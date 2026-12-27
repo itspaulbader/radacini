@@ -1,0 +1,167 @@
+
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Cache-Control" content="no-store">
+<meta name="theme-color" content="#fcfaf5">
+<title>Rădăcini</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232d473a'/%3E%3Cpath fill='%23f8ecce' d='M32 9C20 9 10 18 10 34c13 2 15-1 20-6v15l-9 9h22l-9-9V31c5 4 11 5 20 3C54 18 44 9 32 9Z'/%3E%3C/svg%3E">
+<style>
+@font-face {
+  font-family: 'Cormorant Garamond Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 700;
+  src: url(cormorant-garamond-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+197, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E2-1E3, U+1E6-1EB, U+1F8-21B, U+232-233, U+237, U+244, U+251, U+259, U+261, U+268, U+289, U+2BC, U+2BE-2BF, U+2C7-2C8, U+2CA-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1DB0, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E30-1E31, U+1E36-1E3B, U+1E3E-1E4B, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AA-20AB, U+20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+2113, U+A729, U+A78B-A78C;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 700;
+  src: url(cormorant-garamond-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1FA-1FB, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF;
+}
+
+@font-face {
+  font-family: 'DM Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 1000;
+  src: url(dm-sans-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+D, U+20, U+A0, U+100-107, U+10A-11B, U+11E-123, U+126-130, U+132-133, U+136-137, U+139-148, U+14A-151, U+154-15B, U+15E-165, U+168-17E, U+18F, U+192, U+1FC-1FD, U+218-21B, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A8, U+20B9-20BA, U+20BD, U+2113;
+}
+
+@font-face {
+  font-family: 'DM Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 1000;
+  src: url(dm-sans-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+*{box-sizing:border-box}
+:root{color:#243e32;font:100%/1.5 'DM Sans Variable',system-ui,sans-serif;background:#faf8f0;-webkit-font-smoothing:antialiased}
+body,p,h1{margin:0}
+main{min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:38px 0 8vh;text-align:center}
+.scene{position:relative;width:100%;height:clamp(222px,24vw,400px);display:grid;place-items:center;isolation:isolate}
+.scene:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 32% 62% at 50% 46%,#fcf8edd9,#fcf8ed80 68%,transparent),url(landscape.png) center 51%/100% auto no-repeat;mask-image:linear-gradient(transparent,black 21%,black 79%,transparent);-webkit-mask-image:linear-gradient(transparent,black 21%,black 79%,transparent)}
+.overline{display:flex;gap:15px;align-items:center;justify-content:center;font-size:.81rem;letter-spacing:.22em;text-transform:uppercase;font-weight:650;color:#966239}
+.overline:before,.overline:after{content:'';width:38px;height:1px;background:#ae875c}
+.oak{width:53px;height:53px;color:#304e39;display:block;margin:0 auto 15px}
+h1{font:650 clamp(4.5rem,7.2vw,7.6rem)/1.07 'Cormorant Garamond Variable',Georgia,serif;letter-spacing:-.05em;margin:3px 0 18px}
+.welcome{margin-bottom:24px}
+.box{width:min(380px,100% - 44px);text-align:left;position:relative;z-index:1;margin-top:8px}
+label{display:block;font-weight:620;margin:0 0 8px;font-size:.94rem}
+.control{display:flex;align-items:center;gap:12px;background:#fffef9;border:1px solid #cac7bb;border-radius:13px;height:54px;padding:0 7px 0 15px}
+.control:focus-within{box-shadow:0 0 0 3px #8f9e8159;border-color:#587159}
+input,button{background:none;border:none;color:inherit;font:inherit}
+input{width:100%;min-width:0;outline:none;padding:0}
+input::placeholder{color:#7a796f}
+button{cursor:pointer;min-height:42px}
+button:focus-visible{outline:2px solid #98754d;outline-offset:3px}
+svg{display:block;flex-shrink:0}
+.eye{width:40px;display:grid;place-items:center;padding:0;flex:none;border-radius:50%}
+.eye:hover{background:#eeeee3}
+.eye[aria-pressed=false] .slash{display:none}
+.enter{margin-top:14px;width:100%;height:53px;font-weight:580;color:white;border-radius:13px;background:#294d3b;display:flex;gap:12px;align-items:center;justify-content:center}
+.enter:disabled{opacity:.74;cursor:progress}
+.enter:hover{background:#1d3b2b}
+.explain{text-align:center;color:#64675b;font-size:.92rem;margin:18px auto 0;max-width:330px}
+#note{margin-top:12px;text-align:center;font-size:.95rem;color:#943e21}
+#note:empty{display:none}
+header{display:flex;justify-content:flex-end;align-items:center;position:absolute;z-index:2;top:max(env(safe-area-inset-top),18px);right:clamp(18px,4vw,86px)}
+header button{display:flex;align-items:center;gap:7px;min-height:44px;font-size:.925rem;font-weight:600}
+@media(max-width:740px){
+ .scene{height:214px}.scene:before{background-size:100% 100%,100% auto;mask-image:linear-gradient(transparent 20%,black 35%,black 65%,transparent 80%);-webkit-mask-image:linear-gradient(transparent 20%,black 35%,black 65%,transparent 80%)}
+ .welcome{margin-bottom:15px}.oak{height:40px;width:40px;margin-bottom:8px}
+ .overline{font-size:.77rem;gap:9px}.overline:before,.overline:after{width:24px}
+ h1{font-size:clamp(3.2rem,14vw,4.6rem);margin:7px 0 8px}
+ .box{margin-top:0}
+ main{padding-top:72px;padding-bottom:15vh}
+}
+@media(max-height:650px){main{justify-content:flex-start;padding:34px 0 21px}.scene{height:192px}.oak{width:35px;height:35px;margin-bottom:6px}h1{font-size:3.85rem}.box{margin-top:1px}header{top:7px}}
+</style>
+</head>
+<body>
+<header><button type="button" id="lang"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M3 12h18"/></svg><span>English</span></button></header>
+<main>
+<div class="scene">
+<div class="welcome">
+<svg class="oak" viewBox="0 0 52 52" width="44" height="44" fill="currentColor" aria-hidden="true"><path transform="translate(26 4) rotate(0)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(31.1 8.05) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(20.9 8.05) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(26 12.1) rotate(0)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(31.1 16.15) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(20.9 16.15) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(36.2 12.1) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(15.8 12.1) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(15.8 20.2) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(36.2 20.2) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(10.700000000000001 20.2) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(41.3 20.2) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(10.700000000000001 24.25) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(41.3 24.25) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(5.600000000000001 28.299999999999997) rotate(-78)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(46.4 28.299999999999997) rotate(78)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(36.2 28.299999999999997) rotate(78)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(15.8 28.299999999999997) rotate(-78)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(10.700000000000001 32.349999999999994) rotate(-78)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(41.3 32.349999999999994) rotate(78)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(20.9 24.25) rotate(-45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path transform="translate(31.1 24.25) rotate(45)" d="M0-3.9Q4 0 0 3.8Q-4 0 0-3.9"/><path d="M26 14q-1 9-1 13l-9-9 7 12q-5-1-11-6 6 8 12 9 1 11-13 12 10 0 13-3l-5 6 7-5 7 5-5-6q4 3 13 3-13-2-13-12 8-2 12-9-5 5-11 6l7-12-9 9z"/></svg>
+<div class="overline" id="top">Arhiva familiei</div>
+<h1>Rădăcini</h1>
+</div></div>
+<div class="box">
+<form id="gate" autocomplete="off">
+<label for="key">Parola familiei</label>
+<div class="control">
+<svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></svg>
+<input type="password" id="key" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" required aria-describedby="note" placeholder="Introdu parola">
+<button class="eye" type="button" aria-pressed="false" aria-label="Arată parola"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round"><path d="M2 12Q12 -3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3.3"/><path class="slash" d="M3 3l18 18"/></svg></button>
+</div>
+<p role="alert" id="note"></p>
+<button class="enter" type="submit"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 9v4M5 16v-3h14v3"/><rect x="9" y="3" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/></svg><span>Deschide arborele</span></button>
+</form>
+<p class="explain">Folosește parola primită de la familie.</p>
+<noscript>Activează JavaScript pentru a deschide arhiva.</noscript>
+</div></main>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),field=$('#key'),form=$('#gate'),notice=$('#note'),submit=$('.enter');
+let en=false,busy=false;
+const t=(r,e)=>en?e:r;
+const translate=()=>{
+ document.documentElement.lang=en?'en':'ro';
+ $('#lang span').textContent=t('English','Română');$('#top').textContent=t('Arhiva familiei','Family archive');
+ $('label').textContent=t('Parola familiei','Family password');
+ field.placeholder=t('Introdu parola','Enter password');
+ $('.eye').setAttribute('aria-label',t('Arată parola','Show password'));
+ $('.enter span').textContent=busy?t('Se deschide…','Opening…'):t('Deschide arborele','Open the tree');
+ $('.explain').textContent=t('Folosește parola primită de la familie.','Use the password you received from the family.');
+};
+$('#lang').onclick=()=>{en=!en;notice.textContent='';translate()};
+$('.eye').onclick=()=>{field.type=field.type==='password'?'text':'password';$('.eye').setAttribute('aria-pressed',field.type==='text')};
+field.oninput=()=>{notice.textContent=''};
+let archive;
+form.onsubmit=async ev=>{
+ ev.preventDefault();if(busy)return;busy=true;submit.disabled=true;notice.textContent='';translate();
+ let phase=0;
+ try{
+  if(!window.crypto?.subtle)throw new Error();
+  const normalized=field.value.replace(/[\s\-–—]/g,'').toLowerCase();
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(normalized),'PBKDF2',false,['deriveKey']);
+  if(!archive){
+   const resp=await fetch('./archive.bin',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'});
+   if(!resp.ok)throw new Error();
+   const bytes=new Uint8Array(await resp.arrayBuffer());
+   if(bytes.length<48||new TextDecoder().decode(bytes.slice(0,4))!=='RAD1')throw new Error();
+   archive=bytes;
+  }
+  const salt=archive.subarray(4,20),iv=archive.subarray(20,32);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  phase=1;
+  const clear=await crypto.subtle.decrypt({name:'AES-GCM',iv,additionalData:archive.subarray(0,32),tagLength:128},key,archive.subarray(32));
+  phase=2;field.value='';
+  const len=new DataView(clear).getUint32(0),part=new Uint8Array(clear,4,len);
+  const original=new TextDecoder().decode(part);
+  const htmlURL=URL.createObjectURL(new Blob([part],{type:'text/html;charset=utf-8'}));
+  const bookURL=URL.createObjectURL(new Blob([new Uint8Array(clear,4+len)],{type:'application/pdf'}));
+  const page=original.replace('offline=true;','offline=false;').replace("en=/^#en\\b/.test(location.hash)","en="+en).replace('href="./Albumul-familiei.pdf"','href="'+bookURL+'"').replace('href="./Radacini.html"','href="'+htmlURL+'"').replace('const guarded=false;','const guarded=true;');
+  archive=null;
+  document.open();document.write(page);document.close();
+ }catch(e){
+  notice.textContent=phase===1?t('Parola nu se potrivește. Mai încearcă o dată.','That password didn’t work. Please try again.'):t('Arhiva nu s-a putut deschide. Verifică internetul și reîncearcă.','Could not open the archive. Check your connection and try again.');
+  busy=false;submit.disabled=false;translate();field.focus();field.select()
+ }
+};
+})();
+</script>
+</body></html>
+
